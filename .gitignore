@@ -1,0 +1,23 @@
+# Build artifacts
+/build/
+*.exe
+*.o
+*.obj
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDE specific files (CLion, VSCode, etc.)
+.idea/
+.vscode/
+
+# Windows specific
+Thumbs.db
+
+# Other
+*.log
+*.tmp
+*.bak
